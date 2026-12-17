@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="Animated Footer Wave">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="8" y="8" width="884" height="104" rx="16"/>
+    </clipPath>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .wave1 {
+        animation: shift1 9s ease-in-out infinite alternate;
+      }
+      .wave2 {
+        animation: shift2 11s ease-in-out infinite alternate;
+      }
+      @keyframes shift1 {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-60px); }
+      }
+      @keyframes shift2 {
+        from { transform: translateX(-50px); }
+        to { transform: translateX(10px); }
+      }
+    </style>
+  </defs>
+
+  <rect x="8" y="8" width="884" height="104" rx="16" fill="#090d16" stroke="#1e293b" stroke-width="1.5"/>
+
+  <g clip-path="url(#footerClip)">
+    <path class="wave1" d="M -40 72 Q 110 38 260 72 T 560 72 T 860 72 T 1060 72 L 1060 120 L -40 120 Z" fill="url(#waveGrad1)"/>
+    <path class="wave2" d="M -40 82 Q 130 50 300 82 T 640 82 T 980 82 L 980 120 L -40 120 Z" fill="url(#waveGrad2)"/>
+  </g>
+
+  <text x="450" y="54" text-anchor="middle" fill="#e2e8f0" font-size="14" font-weight="600" class="mono">
+    Thanks for visiting my profile — let's build something awesome!
+  </text>
+  <text x="450" y="76" text-anchor="middle" fill="#94a3b8" font-size="12" class="mono">
+    github.com/sokleapphorn2929  •  Always learning, always shipping
+  </text>
+</svg>

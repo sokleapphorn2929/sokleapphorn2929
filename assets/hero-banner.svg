@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Sokleap Phorn - Full Stack Developer Hero Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131129"/>
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8">
+        <animate attributeName="stop-color" values="#38bdf8;#818cf8;#c084fc;#38bdf8" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#818cf8">
+        <animate attributeName="stop-color" values="#818cf8;#c084fc;#2dd4bf;#818cf8" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#2dd4bf">
+        <animate attributeName="stop-color" values="#2dd4bf;#38bdf8;#818cf8;#2dd4bf" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <linearGradient id="borderGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.7"/>
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="8" y="8" width="884" height="284" rx="18"/>
+    </clipPath>
+
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      .sans {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      }
+      .cursor {
+        animation: blink 1s step-end infinite;
+      }
+      .pulse-dot {
+        animation: pulse 2.2s ease-in-out infinite;
+        transform-origin: center;
+      }
+      .float-slow {
+        animation: floatY 6s ease-in-out infinite;
+      }
+      .float-med {
+        animation: floatY 4.5s ease-in-out infinite reverse;
+      }
+      .orbit-ring {
+        animation: spin 18s linear infinite;
+        transform-origin: 735px 150px;
+      }
+      .orbit-ring-rev {
+        animation: spinRev 12s linear infinite;
+        transform-origin: 735px 150px;
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+    </style>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="8" y="8" width="884" height="284" rx="18" fill="url(#bgGrad)"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Subtle Grid -->
+    <rect x="8" y="8" width="884" height="284" fill="url(#grid)"/>
+
+    <!-- Ambient Glow Orbs -->
+    <circle cx="150" cy="60" r="190" fill="url(#orb1)">
+      <animate attributeName="cx" values="140;210;140" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;95;60" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="760" cy="230" r="210" fill="url(#orb2)">
+      <animate attributeName="cx" values="760;700;760" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="230;175;230" dur="11s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Animated Scanning Beam -->
+    <rect x="-250" y="8" width="220" height="284" fill="url(#accentGrad)" opacity="0.045" transform="skewX(-18)">
+      <animate attributeName="x" values="-280;1100" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Decorative Right-Side Tech Orbit -->
+    <g opacity="0.95">
+      <circle cx="735" cy="150" r="88" fill="none" stroke="#38bdf8" stroke-opacity="0.18" stroke-width="1.5" stroke-dasharray="6 8" class="orbit-ring"/>
+      <circle cx="735" cy="150" r="64" fill="none" stroke="#a855f7" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="14 6" class="orbit-ring-rev"/>
+      <circle cx="735" cy="150" r="42" fill="#0f172a" stroke="url(#accentGrad)" stroke-width="2"/>
+      <text x="735" y="157" text-anchor="middle" fill="#e2e8f0" font-size="22" font-weight="700" class="mono">&lt;/&gt;</text>
+
+      <!-- Floating Code Chips -->
+      <g class="float-slow">
+        <rect x="615" y="66" width="84" height="26" rx="13" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45"/>
+        <text x="657" y="83" text-anchor="middle" fill="#7dd3fc" font-size="11" font-weight="600" class="mono">React.tsx</text>
+      </g>
+      <g class="float-med">
+        <rect x="765" y="62" width="86" height="26" rx="13" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.45"/>
+        <text x="808" y="79" text-anchor="middle" fill="#d8b4fe" font-size="11" font-weight="600" class="mono">Laravel</text>
+      </g>
+      <g class="float-med">
+        <rect x="605" y="212" width="88" height="26" rx="13" fill="#0f172a" stroke="#2dd4bf" stroke-opacity="0.45"/>
+        <text x="649" y="229" text-anchor="middle" fill="#5eead4" font-size="11" font-weight="600" class="mono">Docker</text>
+      </g>
+      <g class="float-slow">
+        <rect x="772" y="210" width="82" height="26" rx="13" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.45"/>
+        <text x="813" y="227" text-anchor="middle" fill="#a5b4fc" font-size="11" font-weight="600" class="mono">C++ / C#</text>
+      </g>
+    </g>
+
+    <!-- Status Pill -->
+    <g>
+      <rect x="44" y="42" width="278" height="28" rx="14" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+      <circle cx="62" cy="56" r="4.5" fill="#22c55e" class="pulse-dot"/>
+      <text x="76" y="60" fill="#cbd5e1" font-size="12" font-weight="500" class="mono">CS @ Royal University of Phnom Penh</text>
+    </g>
+
+    <!-- Main Heading -->
+    <text x="44" y="122" fill="#f8fafc" font-size="40" font-weight="800" letter-spacing="-0.8" class="sans">
+      Hi, I'm <tspan fill="url(#accentGrad)">Sokleap Phorn</tspan>
+    </text>
+
+    <!-- Animated Role Subtitle -->
+    <g transform="translate(44, 158)">
+      <text x="0" y="0" fill="#94a3b8" font-size="16" font-weight="500" class="mono">$ role --current</text>
+      <text x="168" y="0" fill="#38bdf8" font-size="16" font-weight="600" class="mono">Full-Stack Web Developer</text>
+      <rect x="404" y="-14" width="9" height="18" rx="2" fill="#38bdf8" class="cursor"/>
+    </g>
+
+    <!-- Tagline -->
+    <text x="44" y="198" fill="#cbd5e1" font-size="15" font-weight="400" class="sans">
+      Crafting clean interfaces, scalable backends, and shipping code since 2024.
+    </text>
+
+    <!-- Mini Info Chips -->
+    <g transform="translate(44, 224)">
+      <rect x="0" y="0" width="152" height="30" rx="8" fill="#0f172a" stroke="#334155"/>
+      <circle cx="17" cy="15" r="4" fill="#38bdf8"/>
+      <text x="29" y="19" fill="#e2e8f0" font-size="12" class="mono">Phnom Penh, KH</text>
+
+      <rect x="164" y="0" width="174" height="30" rx="8" fill="#0f172a" stroke="#334155"/>
+      <polygon points="181,8 176,16 181,16 179,22 186,14 181,14" fill="#facc15"/>
+      <text x="193" y="19" fill="#e2e8f0" font-size="12" class="mono">Full-Stack Dev</text>
+
+      <rect x="350" y="0" width="174" height="30" rx="8" fill="#0f172a" stroke="#334155"/>
+      <circle cx="366" cy="15" r="4" fill="#c084fc"/>
+      <text x="378" y="19" fill="#e2e8f0" font-size="12" class="mono">Bugs since 2024</text>
+    </g>
+
+    <!-- Bottom Animated Progress Bar -->
+    <rect x="8" y="288" width="884" height="4" fill="#1e293b"/>
+    <rect x="8" y="288" width="260" height="4" fill="url(#accentGrad)">
+      <animate attributeName="x" values="-260;900" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Outer Glowing Border -->
+  <rect x="8" y="8" width="884" height="284" rx="18" fill="none" stroke="url(#borderGlow)" stroke-width="1.5"/>
+</svg>

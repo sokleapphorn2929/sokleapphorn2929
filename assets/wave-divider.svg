@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 36" width="900" height="36" role="img" aria-label="Animated Neon Divider">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="75%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulseDot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#e0f2fe" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="20" y1="18" x2="880" y2="18" stroke="url(#divGrad)" stroke-width="2" stroke-opacity="0.55"/>
+
+  <rect x="-120" y="16" width="120" height="4" rx="2" fill="url(#pulseDot)">
+    <animate attributeName="x" values="-120;920" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <polygon points="450,9 459,18 450,27 441,18" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <circle cx="450" cy="18" r="2.5" fill="#2dd4bf">
+    <animate attributeName="r" values="2;3.8;2" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
