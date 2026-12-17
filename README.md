@@ -94,13 +94,16 @@
 <div align="center">
 
 <a href="https://github.com/sokleapphorn2929">
-  <img src="https://streak-stats.demolab.com?user=sokleapphorn2929&theme=tokyo-night&hide_border=true&border_radius=12" alt="GitHub Streak Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sokleapphorn2929&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Stats" height="175" />
+</a>
+<a href="https://github.com/sokleapphorn2929">
+  <img src="https://streak-stats.demolab.com?user=sokleapphorn2929&theme=tokyo-night&hide_border=true&border_radius=12" alt="GitHub Streak Stats" height="175" />
 </a>
 
 <br /><br />
 
 <a href="https://github.com/sokleapphorn2929">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sokleapphorn2929&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="GitHub Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sokleapphorn2929&theme=tokyonight" alt="GitHub Contribution Activity & Profile Summary" width="100%" />
 </a>
 
 </div>
